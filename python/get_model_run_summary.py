@@ -7,7 +7,7 @@ from collections import defaultdict
 # CONFIGURATION
 # ----------------------------
 DBT_CLOUD_ACCOUNT_ID = "1"
-DBT_CLOUD_API_TOKEN = "dbtu_PloSEho21e79DtkBt0nRggI1WB-yjO0LOv5xK3riytDheXLhGY"
+DBT_CLOUD_API_TOKEN = "dbtu_XXXX"
 JOB_ID = None  # Optional: restrict to one job
 BASE_URL = f"https://vu491.us1.dbt.com/api/v2/accounts/{DBT_CLOUD_ACCOUNT_ID}"
 
